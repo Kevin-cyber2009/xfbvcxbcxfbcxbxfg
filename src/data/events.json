@@ -1,0 +1,86 @@
+[
+  {
+    "id": "event-1",
+    "name": "Khai giảng",
+    "date": "2024-09-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-2",
+    "name": "Ngày Nhà giáo",
+    "date": "2024-11-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-3",
+    "name": "Hội trại xuân",
+    "date": "2024-01-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-4",
+    "name": "Chuyến dã ngoại",
+    "date": "2025-03-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-5",
+    "name": "Lễ tổng kết",
+    "date": "2025-05-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-6",
+    "name": "Ngày hội sách",
+    "date": "2025-07-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-7",
+    "name": "Đêm văn nghệ",
+    "date": "2025-09-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-8",
+    "name": "Hội thao",
+    "date": "2025-11-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-9",
+    "name": "Xuân yêu thương",
+    "date": "2026-01-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-10",
+    "name": "Chụp kỷ yếu",
+    "date": "2026-03-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-11",
+    "name": "Lễ tri ân",
+    "date": "2026-05-15",
+    "image": "",
+    "demo": true
+  },
+  {
+    "id": "event-12",
+    "name": "Lễ tốt nghiệp",
+    "date": "2026-07-15",
+    "image": "",
+    "demo": true
+  }
+]

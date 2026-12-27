@@ -1,0 +1,37 @@
+{
+  "school": "THPT Tân Phú",
+  "className": "12A...",
+  "years": "2024 — 2027",
+  "start": "2024-09-05",
+  "end": "2027-05-31",
+  "demoMode": true,
+  "hero": "",
+  "audio": "",
+  "teachers": [
+    "Thầy cô THPT Tân Phú"
+  ],
+  "categories": [
+    "Học tập",
+    "Văn nghệ",
+    "Hội trại",
+    "Đi chơi",
+    "Ảnh dìm",
+    "Kỷ yếu",
+    "Tốt nghiệp"
+  ],
+  "grades": [
+    "10",
+    "11",
+    "12"
+  ],
+  "tagline": "Một ngày nào đó, chúng ta sẽ ước được sống lại một ngày bình thường như hôm nay.",
+  "eggs": {
+    "logo": true,
+    "night": true,
+    "birthdays": true,
+    "random": true,
+    "anniversary": true,
+    "plane": true,
+    "rewind": true
+  }
+}

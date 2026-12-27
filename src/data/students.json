@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "student-01",
+    "demo": true,
+    "name": "Nguyễn Minh Anh",
+    "nickname": "Anh",
+    "number": 1,
+    "portrait": "",
+    "birthday": "2009-01-15",
+    "quote": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-001",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-02",
+    "demo": true,
+    "name": "Nguyễn Gia Bảo",
+    "nickname": "Bảo",
+    "number": 2,
+    "portrait": "",
+    "birthday": "2009-02-15",
+    "quote": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mang theo chút nắng của sân trường nhé.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-002",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-03",
+    "demo": true,
+    "name": "Nguyễn Quỳnh Chi",
+    "nickname": "Chi",
+    "number": 3,
+    "portrait": "",
+    "birthday": "2009-03-15",
+    "quote": "Mang theo chút nắng của sân trường nhé.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mình đã từng mười bảy tuổi ở đây.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-003",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-04",
+    "demo": true,
+    "name": "Nguyễn Minh Đức",
+    "nickname": "Đức",
+    "number": 4,
+    "portrait": "",
+    "birthday": "2009-04-15",
+    "quote": "Mình đã từng mười bảy tuổi ở đây.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Hẹn nhau ở một mùa hè khác.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-004",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-05",
+    "demo": true,
+    "name": "Nguyễn Ngọc Hà",
+    "nickname": "Hà",
+    "number": 5,
+    "portrait": "",
+    "birthday": "2009-05-15",
+    "quote": "Hẹn nhau ở một mùa hè khác.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-005",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-06",
+    "demo": true,
+    "name": "Nguyễn Khánh Linh",
+    "nickname": "Linh",
+    "number": 6,
+    "portrait": "",
+    "birthday": "2009-06-15",
+    "quote": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Một lần chung lớp, một đời để nhớ.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-006",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-07",
+    "demo": true,
+    "name": "Nguyễn Nhật Minh",
+    "nickname": "Minh",
+    "number": 7,
+    "portrait": "",
+    "birthday": "2009-07-15",
+    "quote": "Một lần chung lớp, một đời để nhớ.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thanh xuân nằm trong ngăn bàn cũ.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-007",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-08",
+    "demo": true,
+    "name": "Nguyễn Phương Nhi",
+    "nickname": "Nhi",
+    "number": 8,
+    "portrait": "",
+    "birthday": "2009-08-15",
+    "quote": "Thanh xuân nằm trong ngăn bàn cũ.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Ngày ấy, chỉ cần nhìn nhau là cười.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-008",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-09",
+    "demo": true,
+    "name": "Nguyễn Bảo Trâm",
+    "nickname": "Trâm",
+    "number": 9,
+    "portrait": "",
+    "birthday": "2009-09-15",
+    "quote": "Ngày ấy, chỉ cần nhìn nhau là cười.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mai này còn nhớ tên nhau.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-009",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-10",
+    "demo": true,
+    "name": "Trần Minh Anh",
+    "nickname": "Anh",
+    "number": 10,
+    "portrait": "",
+    "birthday": "2009-10-15",
+    "quote": "Mai này còn nhớ tên nhau.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-010",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-11",
+    "demo": true,
+    "name": "Trần Gia Bảo",
+    "nickname": "Bảo",
+    "number": 11,
+    "portrait": "",
+    "birthday": "2009-11-15",
+    "quote": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-011",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-12",
+    "demo": true,
+    "name": "Trần Quỳnh Chi",
+    "nickname": "Chi",
+    "number": 12,
+    "portrait": "",
+    "birthday": "2009-12-15",
+    "quote": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mang theo chút nắng của sân trường nhé.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-012",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-13",
+    "demo": true,
+    "name": "Trần Minh Đức",
+    "nickname": "Đức",
+    "number": 13,
+    "portrait": "",
+    "birthday": "2009-01-15",
+    "quote": "Mang theo chút nắng của sân trường nhé.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mình đã từng mười bảy tuổi ở đây.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-013",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-14",
+    "demo": true,
+    "name": "Trần Ngọc Hà",
+    "nickname": "Hà",
+    "number": 14,
+    "portrait": "",
+    "birthday": "2009-02-15",
+    "quote": "Mình đã từng mười bảy tuổi ở đây.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Hẹn nhau ở một mùa hè khác.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-014",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-15",
+    "demo": true,
+    "name": "Trần Khánh Linh",
+    "nickname": "Linh",
+    "number": 15,
+    "portrait": "",
+    "birthday": "2009-03-15",
+    "quote": "Hẹn nhau ở một mùa hè khác.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-015",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-16",
+    "demo": true,
+    "name": "Trần Nhật Minh",
+    "nickname": "Minh",
+    "number": 16,
+    "portrait": "",
+    "birthday": "2009-04-15",
+    "quote": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Một lần chung lớp, một đời để nhớ.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-016",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-17",
+    "demo": true,
+    "name": "Trần Phương Nhi",
+    "nickname": "Nhi",
+    "number": 17,
+    "portrait": "",
+    "birthday": "2009-05-15",
+    "quote": "Một lần chung lớp, một đời để nhớ.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thanh xuân nằm trong ngăn bàn cũ.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-017",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-18",
+    "demo": true,
+    "name": "Trần Bảo Trâm",
+    "nickname": "Trâm",
+    "number": 18,
+    "portrait": "",
+    "birthday": "2009-06-15",
+    "quote": "Thanh xuân nằm trong ngăn bàn cũ.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Ngày ấy, chỉ cần nhìn nhau là cười.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-018",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-19",
+    "demo": true,
+    "name": "Lê Minh Anh",
+    "nickname": "Anh",
+    "number": 19,
+    "portrait": "",
+    "birthday": "2009-07-15",
+    "quote": "Ngày ấy, chỉ cần nhìn nhau là cười.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mai này còn nhớ tên nhau.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-019",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-20",
+    "demo": true,
+    "name": "Lê Gia Bảo",
+    "nickname": "Bảo",
+    "number": 20,
+    "portrait": "",
+    "birthday": "2009-08-15",
+    "quote": "Mai này còn nhớ tên nhau.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-020",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-21",
+    "demo": true,
+    "name": "Lê Quỳnh Chi",
+    "nickname": "Chi",
+    "number": 21,
+    "portrait": "",
+    "birthday": "2009-09-15",
+    "quote": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-021",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-22",
+    "demo": true,
+    "name": "Lê Minh Đức",
+    "nickname": "Đức",
+    "number": 22,
+    "portrait": "",
+    "birthday": "2009-10-15",
+    "quote": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mang theo chút nắng của sân trường nhé.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-022",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-23",
+    "demo": true,
+    "name": "Lê Ngọc Hà",
+    "nickname": "Hà",
+    "number": 23,
+    "portrait": "",
+    "birthday": "2009-11-15",
+    "quote": "Mang theo chút nắng của sân trường nhé.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mình đã từng mười bảy tuổi ở đây.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-023",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-24",
+    "demo": true,
+    "name": "Lê Khánh Linh",
+    "nickname": "Linh",
+    "number": 24,
+    "portrait": "",
+    "birthday": "2009-12-15",
+    "quote": "Mình đã từng mười bảy tuổi ở đây.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Hẹn nhau ở một mùa hè khác.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-024",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-25",
+    "demo": true,
+    "name": "Lê Nhật Minh",
+    "nickname": "Minh",
+    "number": 25,
+    "portrait": "",
+    "birthday": "2009-01-15",
+    "quote": "Hẹn nhau ở một mùa hè khác.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-025",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-26",
+    "demo": true,
+    "name": "Lê Phương Nhi",
+    "nickname": "Nhi",
+    "number": 26,
+    "portrait": "",
+    "birthday": "2009-02-15",
+    "quote": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Một lần chung lớp, một đời để nhớ.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-026",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-27",
+    "demo": true,
+    "name": "Lê Bảo Trâm",
+    "nickname": "Trâm",
+    "number": 27,
+    "portrait": "",
+    "birthday": "2009-03-15",
+    "quote": "Một lần chung lớp, một đời để nhớ.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thanh xuân nằm trong ngăn bàn cũ.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-027",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-28",
+    "demo": true,
+    "name": "Phạm Minh Anh",
+    "nickname": "Anh",
+    "number": 28,
+    "portrait": "",
+    "birthday": "2009-04-15",
+    "quote": "Thanh xuân nằm trong ngăn bàn cũ.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Ngày ấy, chỉ cần nhìn nhau là cười.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-028",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-29",
+    "demo": true,
+    "name": "Phạm Gia Bảo",
+    "nickname": "Bảo",
+    "number": 29,
+    "portrait": "",
+    "birthday": "2009-05-15",
+    "quote": "Ngày ấy, chỉ cần nhìn nhau là cười.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mai này còn nhớ tên nhau.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-029",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-30",
+    "demo": true,
+    "name": "Phạm Quỳnh Chi",
+    "nickname": "Chi",
+    "number": 30,
+    "portrait": "",
+    "birthday": "2009-06-15",
+    "quote": "Mai này còn nhớ tên nhau.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-030",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-31",
+    "demo": true,
+    "name": "Phạm Minh Đức",
+    "nickname": "Đức",
+    "number": 31,
+    "portrait": "",
+    "birthday": "2009-07-15",
+    "quote": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-001",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-32",
+    "demo": true,
+    "name": "Phạm Ngọc Hà",
+    "nickname": "Hà",
+    "number": 32,
+    "portrait": "",
+    "birthday": "2009-08-15",
+    "quote": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mang theo chút nắng của sân trường nhé.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-002",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-33",
+    "demo": true,
+    "name": "Phạm Khánh Linh",
+    "nickname": "Linh",
+    "number": 33,
+    "portrait": "",
+    "birthday": "2009-09-15",
+    "quote": "Mang theo chút nắng của sân trường nhé.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mình đã từng mười bảy tuổi ở đây.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-003",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-34",
+    "demo": true,
+    "name": "Phạm Nhật Minh",
+    "nickname": "Minh",
+    "number": 34,
+    "portrait": "",
+    "birthday": "2009-10-15",
+    "quote": "Mình đã từng mười bảy tuổi ở đây.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Hẹn nhau ở một mùa hè khác.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-004",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-35",
+    "demo": true,
+    "name": "Phạm Phương Nhi",
+    "nickname": "Nhi",
+    "number": 35,
+    "portrait": "",
+    "birthday": "2009-11-15",
+    "quote": "Hẹn nhau ở một mùa hè khác.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-005",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-36",
+    "demo": true,
+    "name": "Phạm Bảo Trâm",
+    "nickname": "Trâm",
+    "number": 36,
+    "portrait": "",
+    "birthday": "2009-12-15",
+    "quote": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Một lần chung lớp, một đời để nhớ.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-006",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-37",
+    "demo": true,
+    "name": "Đỗ Minh Anh",
+    "nickname": "Anh",
+    "number": 37,
+    "portrait": "",
+    "birthday": "2009-01-15",
+    "quote": "Một lần chung lớp, một đời để nhớ.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thanh xuân nằm trong ngăn bàn cũ.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-007",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-38",
+    "demo": true,
+    "name": "Đỗ Gia Bảo",
+    "nickname": "Bảo",
+    "number": 38,
+    "portrait": "",
+    "birthday": "2009-02-15",
+    "quote": "Thanh xuân nằm trong ngăn bàn cũ.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Ngày ấy, chỉ cần nhìn nhau là cười.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-008",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-39",
+    "demo": true,
+    "name": "Đỗ Quỳnh Chi",
+    "nickname": "Chi",
+    "number": 39,
+    "portrait": "",
+    "birthday": "2009-03-15",
+    "quote": "Ngày ấy, chỉ cần nhìn nhau là cười.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mai này còn nhớ tên nhau.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-009",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-40",
+    "demo": true,
+    "name": "Đỗ Minh Đức",
+    "nickname": "Đức",
+    "number": 40,
+    "portrait": "",
+    "birthday": "2009-04-15",
+    "quote": "Mai này còn nhớ tên nhau.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-010",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-41",
+    "demo": true,
+    "name": "Đỗ Ngọc Hà",
+    "nickname": "Hà",
+    "number": 41,
+    "portrait": "",
+    "birthday": "2009-05-15",
+    "quote": "Có những ngày bình thường mà sau này mình sẽ nhớ mãi.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-011",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-42",
+    "demo": true,
+    "name": "Đỗ Khánh Linh",
+    "nickname": "Linh",
+    "number": 42,
+    "portrait": "",
+    "birthday": "2009-06-15",
+    "quote": "Thật may vì năm ấy chúng ta đã gặp nhau.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mang theo chút nắng của sân trường nhé.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-012",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-43",
+    "demo": true,
+    "name": "Đỗ Nhật Minh",
+    "nickname": "Minh",
+    "number": 43,
+    "portrait": "",
+    "birthday": "2009-07-15",
+    "quote": "Mang theo chút nắng của sân trường nhé.",
+    "tags": [
+      "Mơ mộng",
+      "Yêu sách"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Mình đã từng mười bảy tuổi ở đây.",
+    "dream": "Được đặt chân đến những vùng đất mới.",
+    "favorite": "memory-013",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-44",
+    "demo": true,
+    "name": "Đỗ Phương Nhi",
+    "nickname": "Nhi",
+    "number": 44,
+    "portrait": "",
+    "birthday": "2009-08-15",
+    "quote": "Mình đã từng mười bảy tuổi ở đây.",
+    "tags": [
+      "Năng động",
+      "Hài hước"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Hẹn nhau ở một mùa hè khác.",
+    "dream": "Mở một tiệm sách nhỏ.",
+    "favorite": "memory-014",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "student-45",
+    "demo": true,
+    "name": "Đỗ Bảo Trâm",
+    "nickname": "Trâm",
+    "number": 45,
+    "portrait": "",
+    "birthday": "2009-09-15",
+    "quote": "Hẹn nhau ở một mùa hè khác.",
+    "tags": [
+      "Trầm tính",
+      "Tinh tế"
+    ],
+    "bio": "Một người bạn của lớp, luôn giữ lại những mẩu chuyện nhỏ trong ba năm học.",
+    "message": "Nhớ cả tiếng ghế kéo mỗi giờ ra chơi.",
+    "dream": "Trở thành người thầy mình từng ngưỡng mộ.",
+    "favorite": "memory-015",
+    "photos": [
+      "",
+      "",
+      ""
+    ]
+  }
+]
